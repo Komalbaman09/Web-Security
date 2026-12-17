@@ -1,0 +1,15 @@
+venv/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+
+*.db
+*.sqlite
+*.sqlite3
+
+*.db
+*.sqlite
+*.sqlite3
+reports/*.docx.zip
